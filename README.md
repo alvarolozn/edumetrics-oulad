@@ -19,6 +19,4 @@ Análisis de retención, participación y rendimiento estudiantil usando el data
 posiblemente se agregue un frontend con el fin de visualizar los datos de la mejor forma 
 
 ## Datos
-Los archivos CSV originales no se incluyen en este repositorio por tamaño. Descárgalos desde [UCI Machine Learning Repository — OULAD](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) y colócalos en `data/`.#� �e�d�u�m�e�t�r�i�c�s�-�o�u�l�a�d�
-�
-�
+Los archivos CSV originales no se incluyen en este repositorio por tamaño. Descárgalos desde [UCI Machine Learning Repository — OULAD](https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset) y colócalos en `data/`.
